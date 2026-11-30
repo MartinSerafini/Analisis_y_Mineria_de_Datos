@@ -1,0 +1,31 @@
+# --- Datos: no se suben al repositorio ---
+data/raw/*
+data/clean/*
+!data/raw/.gitkeep
+!data/clean/.gitkeep
+# Si agregás una muestra pública, ponela en data/sample/ (no está ignorada)
+
+# Archivos de datos sueltos fuera de data/
+*.csv
+*.xlsx
+*.parquet
+!data/sample/*.csv
+
+# --- Credenciales y configuración local ---
+.env
+*.env
+credentials*.json
+secrets.toml
+.streamlit/secrets.toml
+
+# --- Python / Jupyter ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- Sistema ---
+.DS_Store
+Thumbs.db
+desktop.ini
