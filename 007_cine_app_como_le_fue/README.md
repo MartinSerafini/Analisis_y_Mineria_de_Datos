@@ -34,8 +34,8 @@ Si falta un dato, la app lo indica con «Sin datos.» y sigue funcionando.
 Desde la app se pueden descargar, para cada película y cada persona, resúmenes en formato A4 listos para imprimir o compartir, y la evolución de la taquilla de cada película como imagen 16:9.
 
 <p align="center">
-  <img src="figures/resumen_pelicula.jpg" width="49%" alt="Resumen de la película: Avengers: Endgame">
-  <img src="figures/resumen_trayectoria.jpg" width="49%" alt="Resumen de trayectoria: Robert Downey Jr.">
+  <img src="figures/resumen_pelicula.jpg" width="48%" alt="Resumen de la película: Avengers: Endgame">
+  <img src="figures/resumen_trayectoria.jpg" width="48%" alt="Resumen de trayectoria: Robert Downey Jr.">
 </p>
 <p align="center">
   <img src="figures/grafico_pelicula.png" width="98%" alt="Evolución de la taquilla de Avengers: Endgame">
